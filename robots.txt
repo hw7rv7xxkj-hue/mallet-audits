@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hw7rv7xxkj-hue.github.io/mallet-audits/sitemap.xml
